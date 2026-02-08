@@ -1,0 +1,7 @@
+{
+  "name": "StockMaster Metadata AI",
+  "description": "Professional AI-powered tool to generate optimized titles, descriptions, and keywords for stock photography, videos, and vectors.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
